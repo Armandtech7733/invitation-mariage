@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Armel & Amanda — Invitation de mariage</title>
+<meta name="description" content="Armel et Amanda vous invitent à leur mariage le 15 décembre 2026 à Ouagadougou.">
+<meta name="theme-color" content="#b95c3a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Cinzel:wght@400;500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--cr:#f6ecdc;--cr2:#efe0c8;--te:#b95c3a;--te2:#9a4a2d;--br:#3b2418;--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--cr);color:var(--br);font:300 1.05rem/1.7 Jost,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:400}
+.script{font-family:'Pinyon Script',cursive;font-weight:400}
+.petit{font-family:Cinzel,serif;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:var(--te)}
+section{padding:88px 26px;max-width:560px;margin:auto;text-align:center}
+h2{font-size:clamp(1.9rem,8vw,2.6rem);line-height:1.2;margin:10px 0 34px}
+.filet{width:56px;height:1px;background:var(--te);margin:0 auto 26px}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1.5s var(--ease),transform 1.5s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.w{display:inline-block;opacity:0;transform:translateY(.55em);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease);transition-delay:calc(var(--i)*.13s)}
+.in .w,.w.in{opacity:1;transform:none}
+.btn{display:inline-block;background:var(--te);color:var(--cr);font:500 .85rem Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:16px 34px;border:0;border-radius:999px;cursor:pointer;transition:background .6s,transform .6s}
+.btn:hover,.btn:focus-visible{background:var(--te2)}
+.btn.clair{background:transparent;color:var(--te);border:1px solid var(--te)}
+:focus-visible{outline:2px solid var(--te);outline-offset:3px}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#f9f1e3,#e7d3b4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;transition:opacity 1.4s ease}
+#intro.done{opacity:0;pointer-events:none}
+.stage{transition:transform 1.4s var(--ease) 0s}
+.env{position:relative;width:min(80vw,330px);aspect-ratio:3/2;perspective:1000px}
+.env>*{position:absolute}
+.dos{inset:0;background:#a24f31;border-radius:4px;box-shadow:0 20px 40px rgba(59,36,24,.28)}
+.carte{left:6%;right:6%;top:6%;bottom:6%;background:var(--cr);z-index:2;display:grid;place-content:center;text-align:center;transition:transform 1.3s var(--ease) 1.1s;box-shadow:0 0 0 1px #e3cfae inset}
+.carte .script{font-size:2.1rem;line-height:1.1;color:var(--te)}
+.poche{inset:0;z-index:3;background:linear-gradient(160deg,#c46a47,#b05a3a);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:4px}
+.rabat{left:0;right:0;top:0;height:56%;background:#c8704c;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:4;transition:transform 1.1s var(--ease),z-index 0s .55s}
+.cachet{left:50%;top:56%;width:25%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);z-index:5;background:radial-gradient(circle at 35% 30%,#8b3a22,#5e2412);box-shadow:0 3px 8px rgba(0,0,0,.4),0 0 0 4px #7a301b inset;display:grid;place-content:center;color:#e9c9a8;font:400 1.15rem 'Pinyon Script',cursive;transition:opacity .6s,transform .8s}
+.cachet::after{content:"";position:absolute;inset:7px;border:1px solid rgba(233,201,168,.45);border-radius:50%}
+.ouvert .rabat{transform:rotateX(180deg);z-index:1}
+.ouvert .cachet{opacity:0;transform:translate(-50%,-50%) scale(1.4)}
+.ouvert .carte{transform:translateY(-58%)}
+.ouvert.zoom .stage,#intro.zoom .stage{transform:scale(1.5)}
+#intro.ouvert .btn{opacity:0;pointer-events:none}
+#intro .btn{transition:opacity .6s}
+
+/* accueil */
+.hero{position:relative;height:100svh;min-height:600px;max-width:none;padding:0 26px;color:var(--cr);display:flex;flex-direction:column;justify-content:center;align-items:center;background:var(--br) url(photos/accueil.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(59,36,24,.55),rgba(59,36,24,.25) 45%,rgba(59,36,24,.8))}
+.hero>*{position:relative}
+.hero .petit{color:#f0d3b8}
+.noms{font-size:clamp(4rem,21vw,6.6rem);line-height:.95;margin:16px 0 4px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.noms span{display:block}
+.esper{font-size:2.4rem;color:#e9b595;line-height:1}
+.hero .date{font:400 1.25rem 'Bodoni Moda',serif;letter-spacing:.12em;margin:14px 0 8px}
+.hero .acc{max-width:22em;margin:0 auto 28px;color:#f6ecdc}
+.cd{display:flex;gap:10px;justify-content:center}
+.cd div{width:70px;padding:12px 0 9px;border:1px solid rgba(246,236,220,.5);border-radius:4px;backdrop-filter:blur(4px);background:rgba(59,36,24,.25)}
+.cd b{display:block;font:400 1.7rem/1.1 'Bodoni Moda',serif}
+.cd small{font:400 .62rem Cinzel,serif;letter-spacing:.2em;text-transform:uppercase}
+.defil{position:absolute;bottom:22px;width:1px;height:44px;background:linear-gradient(var(--cr),transparent);animation:cl 2.6s ease-in-out infinite}
+@keyframes cl{0%,100%{opacity:.2}50%{opacity:1}}
+
+/* histoire */
+.tl{position:relative;text-align:left;padding-left:38px}
+.tl .ligne{position:absolute;left:7px;top:6px;bottom:6px;width:1px;background:var(--te);transform-origin:top;transform:scaleY(var(--p,0))}
+.tl article{position:relative;margin-bottom:44px}
+.tl article:last-child{margin:0}
+.tl article::before{content:"";position:absolute;left:-38px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--cr);border:1px solid var(--te);box-shadow:0 0 0 4px var(--cr)}
+.tl h3{font-size:1.5rem;margin:2px 0 6px}
+/* galerie */
+.galerie{max-width:none;padding:88px 0;overflow:hidden;background:var(--cr2)}
+.galerie h2,.galerie .petit{padding:0 26px}
+.cadre{width:min(78vw,380px);aspect-ratio:4/5;overflow:hidden;margin:0 auto 34px;box-shadow:0 22px 40px -18px rgba(59,36,24,.5)}
+.cadre img{width:100%;height:122%;object-fit:cover;display:block;transform:translateY(var(--y,0)) scale(var(--sc,1.05));will-change:transform}
+/* programme */
+.prog{list-style:none;padding:0;text-align:left}
+.prog li{display:flex;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(185,92,58,.3)}
+.prog li:last-child{border:0}
+.prog time{flex:0 0 76px;font:500 1.35rem 'Bodoni Moda',serif;color:var(--te)}
+.prog b{display:block;font:400 1.2rem 'Bodoni Moda',serif}
+/* lieu */
+.lieu{background:var(--br);color:var(--cr);max-width:none}
+.lieu>*{max-width:508px;margin-left:auto;margin-right:auto}
+.lieu .petit{color:#e9b595}
+.lieu .filet{background:#e9b595}
+.carte-map{width:100%;height:260px;border:0;border-radius:4px;margin:28px auto 30px;display:block;filter:sepia(.35) saturate(.9)}
+.lieu .btn{background:var(--cr);color:var(--br)}
+/* tenue */
+.pastilles{display:flex;justify-content:center;gap:22px;margin-top:30px}
+.pastilles i{display:block;width:62px;height:62px;border-radius:50%;box-shadow:0 0 0 5px var(--cr),0 0 0 6px rgba(59,36,24,.25)}
+.pastilles span{display:block;font-size:.8rem;margin-top:14px}
+/* rsvp + pied */
+.rsvp{background:var(--cr2);max-width:none}
+.rsvp>*{max-width:508px;margin-left:auto;margin-right:auto}
+.rsvp p+p{margin-top:8px}
+.rsvp .btn{margin:28px 0 22px}
+footer{padding:90px 26px calc(70px + env(safe-area-inset-bottom));text-align:center}
+footer .script{font-size:3.4rem;color:var(--te);line-height:1;margin:18px 0 6px}
+footer .ini{font:400 1.1rem 'Bodoni Moda',serif;letter-spacing:.3em}
+
+@media (prefers-reduced-motion:reduce){
+*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.rv,.w{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body class="lock">
+
+<div id="intro" aria-label="Enveloppe d'invitation">
+  <div class="stage"><div class="env">
+    <div class="dos"></div>
+    <div class="carte"><span class="petit" style="font-size:.6rem">Vous êtes invités</span><span class="script" data-i="noms"></span></div>
+    <div class="poche"></div>
+    <div class="rabat"></div>
+    <div class="cachet" data-i="ini"></div>
+  </div></div>
+  <button class="btn" id="ouvrir">Ouvrir notre invitation</button>
+</div>
+
+<main>
+<section class="hero" id="accueil">
+  <p class="petit rv" data-h>Nous nous marions</p>
+  <h1 class="script noms rv" data-h><span data-t="n1"></span><span class="esper">&amp;</span><span data-t="n2"></span></h1>
+  <p class="date rv" data-h data-t="dateTxt"></p>
+  <p class="acc rv" data-h data-t="accueil"></p>
+  <div class="cd rv" data-h id="cd" aria-live="off">
+    <div><b>0</b><small>jours</small></div><div><b>0</b><small>heures</small></div><div><b>0</b><small>min</small></div><div><b>0</b><small>sec</small></div>
+  </div>
+  <span class="defil"></span>
+</section>
+
+<section id="histoire">
+  <p class="petit rv">Notre histoire</p>
+  <h2 class="words" data-t="titreHistoire"></h2>
+  <div class="tl rv" id="tl"><span class="ligne"></span></div>
+</section>
+
+<section class="galerie" id="galerie">
+  <p class="petit rv">Galerie</p>
+  <h2 class="words" data-t="titreGalerie"></h2>
+  <div id="photos"></div>
+</section>
+
+<section id="programme">
+  <p class="petit rv">Le programme</p>
+  <h2 class="words" data-t="titreProgramme"></h2>
+  <ul class="prog rv" id="prog"></ul>
+</section>
+
+<section class="lieu" id="lieu">
+  <p class="petit rv">Le lieu</p>
+  <h2 class="words" data-t="titreLieu"></h2>
+  <div class="filet rv"></div>
+  <p class="rv"><span data-t="lieu"></span><br><span data-t="adresse"></span></p>
+  <iframe class="carte-map rv" id="map" title="Carte du lieu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <a class="btn rv" id="iti" target="_blank" rel="noopener">Ouvrir l'itinéraire</a>
+</section>
+
+<section id="tenue">
+  <p class="petit rv">Tenue</p>
+  <h2 class="words" data-t="titreTenue"></h2>
+  <p class="rv" data-t="tenue"></p>
+  <div class="pastilles rv" id="pastilles"></div>
+</section>
+
+<section class="rsvp" id="rsvp">
+  <p class="petit rv">Confirmer ma présence</p>
+  <h2 class="words" data-t="titreRsvp"></h2>
+  <p class="rv" data-t="rsvpTexte"></p>
+  <a class="btn rv" id="rsvpBtn" target="_blank" rel="noopener">Confirmer ma présence</a>
+  <p class="rv petit">Réponse avant le <span data-t="rsvpDate"></span></p>
+</section>
+</main>
+
+<footer>
+  <p class="petit rv">Avec tout notre amour</p>
+  <p class="script rv" data-t="merci"></p>
+  <p class="ini rv" data-i="ini2"></p>
+  <p class="rv" style="margin-top:14px;color:var(--te);letter-spacing:.08em" data-t="hashtag"></p>
+</footer>
+
+<script>
+/* ============ TEXTES À MODIFIER ============ */
+const C={
+  n1:"Armel", n2:"Amanda",
+  dateTxt:"15 décembre 2026",
+  dateHeure:"2026-12-15T10:00:00+00:00",   // date + heure du mariage (Ouagadougou = UTC+0)
+  accueil:"Nous avons la joie de vous inviter à célébrer le plus beau jour de notre vie.",
+  titreHistoire:"Notre histoire",
+  histoire:[
+    ["La rencontre","Une rencontre simple, un sourire, et le sentiment que quelque chose commençait. [Ajoutez votre date et votre lieu.]"],
+    ["Le premier rendez-vous","Des heures qui passent sans qu'on s'en aperçoive. [Racontez ce moment en une ou deux phrases.]"],
+    ["La demande en mariage","Une question, un oui, et le début d'une nouvelle vie à deux. [Racontez comment ça s'est passé.]"]
+  ],
+  titreGalerie:"Quelques souvenirs",
+  nbPhotos:5,                                // photos/galerie-1.jpg … galerie-N.jpg
+  titreProgramme:"Le programme du jour",
+  programme:[
+    ["09:00","Accueil des invités","Installation et rafraîchissements"],
+    ["10:00","Cérémonie","Échange des vœux et des alliances"],
+    ["12:00","Séance photos","Avec la famille et les amis"],
+    ["13:30","Repas","Déjeuner et animations"],
+    ["17:00","Remerciements","Un dernier mot avant de se quitter"]
+  ],
+  titreLieu:"Où nous retrouver",
+  lieu:"Salle des banquets de Ouaga 2000",
+  adresse:"01BF26499, Ouagadougou, Burkina Faso",
+  titreTenue:"Code vestimentaire",
+  tenue:"Tenue élégante. Les teintes chaudes (terracotta, crème, brun) sont les bienvenues. Merci d'éviter le blanc, réservé à la mariée.",
+  couleurs:[["#f6ecdc","Crème"],["#b95c3a","Terracotta"],["#3b2418","Brun"]],
+  titreRsvp:"Serez-vous des nôtres ?",
+  rsvpTexte:"Votre présence nous ferait un immense plaisir. Merci de nous répondre à l'aide du formulaire.",
+  rsvpDate:"13 décembre 2026",
+  rsvpUrl:"https://forms.gle/VOTRE-LIEN",    // lien de votre formulaire (Google Forms, WhatsApp…)
+  merci:"Merci de faire partie de notre histoire",
+  hashtag:"#ArmelEtAmanda"
+};
+/* ============================================ */
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ini=C.n1[0]+"&"+C.n2[0];
+$$('[data-t]').forEach(e=>e.textContent=C[e.dataset.t]);
+$('[data-i=noms]').textContent=C.n1+" & "+C.n2;
+$('[data-i=ini]').textContent=ini;
+$('[data-i=ini2]').textContent=ini.replace("&"," & ");
+const adr=encodeURIComponent(C.lieu+", "+C.adresse);
+$('#map').src="https://www.google.com/maps?q="+adr+"&output=embed";
+$('#iti').href="https://www.google.com/maps/dir/?api=1&destination="+adr;
+$('#rsvpBtn').href=C.rsvpUrl;
+
+$('#tl').insertAdjacentHTML('beforeend',C.histoire.map(([t,p])=>`<article class="rv"><h3>${t}</h3><p>${p}</p></article>`).join(''));
+$('#prog').innerHTML=C.programme.map(([h,t,d])=>`<li><time>${h}</time><div><b>${t}</b>${d}</div></li>`).join('');
+$('#pastilles').innerHTML=C.couleurs.map(([c,n])=>`<div><i style="background:${c}"></i><span>${n}</span></div>`).join('');
+$('#photos').innerHTML=Array.from({length:C.nbPhotos},(_,i)=>`<div class="cadre rv"><img src="photos/galerie-${i+1}.jpg" alt="Photo ${i+1} des mariés" loading="lazy"></div>`).join('');
+
+/* titres mot par mot */
+$$('h2.words').forEach(h=>{
+  h.innerHTML=h.textContent.split(' ').map((m,i)=>`<span class="w" style="--i:${i}">${m}</span>`).join(' ');
+});
+
+/* apparition au défilement */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+$$('.rv:not([data-h]),h2.words').forEach(e=>io.observe(e));
+
+/* compte à rebours */
+const cible=new Date(C.dateHeure).getTime(), cd=$$('#cd b');
+function tic(){
+  let d=Math.max(0,cible-Date.now())/1000|0;
+  [d/86400|0,d%86400/3600|0,d%3600/60|0,d%60].forEach((v,i)=>cd[i].textContent=String(v).padStart(i?2:1,'0'));
+}
+tic();setInterval(tic,1000);
+
+/* défilement : frise + profondeur des photos */
+const tl=$('#tl'),cadres=$$('.cadre');let tick=false;
+function maj(){
+  tick=false;const vh=innerHeight;
+  const r=tl.getBoundingClientRect();
+  tl.style.setProperty('--p',reduit?1:Math.min(1,Math.max(0,(vh*.75-r.top)/r.height)));
+  if(reduit)return;
+  cadres.forEach(c=>{
+    const b=c.getBoundingClientRect();
+    const t=(b.top+b.height/2-vh/2)/vh;               // -1 … 1
+    if(Math.abs(t)>1.3)return;
+    const img=c.firstElementChild;
+    img.style.setProperty('--y',(-t*9)+'%');
+    img.style.setProperty('--sc',1.04+Math.abs(t)*.08);
+  });
+}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(maj)}},{passive:true});
+addEventListener('resize',maj);maj();
+
+/* ouverture de l'enveloppe */
+const intro=$('#intro');
+function entrer(){
+  intro.classList.add('done');document.body.classList.remove('lock');
+  $$('[data-h]').forEach((e,i)=>setTimeout(()=>e.classList.add('in'),reduit?0:350+i*320));
+  setTimeout(()=>intro.remove(),1600);
+}
+$('#ouvrir').addEventListener('click',()=>{
+  if(reduit){entrer();return}
+  intro.classList.add('ouvert');
+  setTimeout(()=>intro.classList.add('zoom'),2600);
+  setTimeout(entrer,3700);
+},{once:true});
+</script>
+</body>
+</html>
